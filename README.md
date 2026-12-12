@@ -19,7 +19,7 @@ It was built as an **OOP university project** to demonstrate MVC, the DAO patter
 ---
 
 ## 🎬 Demo Video & 📸 Screenshots
-Check the media folder.
+- Check the media folder.
 ---
 
 ## 🚀 Features
